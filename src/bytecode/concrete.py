@@ -33,7 +33,7 @@ def _set_docstring(code, consts):
         code.docstring = first_const
 
 
-class ConcreteInstr(Instr):
+class ConcreteInstr():
     """Concrete instruction.
 
     arg must be an integer in the range 0..2147483647.
