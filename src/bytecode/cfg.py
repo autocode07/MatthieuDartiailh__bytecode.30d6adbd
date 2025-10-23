@@ -15,7 +15,6 @@ class BasicBlock(_bytecode._InstrList):
             super().__init__(instructions)
 
     def __iter__(self):
-        index = 0
         while index < len(self):
             instr = self[index]
             index += 1
@@ -39,6 +38,7 @@ class BasicBlock(_bytecode._InstrList):
                     )
 
             yield instr
+        index = 0
 
     def __getitem__(self, index):
         value = super().__getitem__(index)
