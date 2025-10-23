@@ -440,8 +440,6 @@ class ControlFlowGraph(_bytecode.BaseBytecode):
                 # don't copy SetLineno objects
                 if isinstance(instr, Instr):
                     instr = instr.copy()
-                    if isinstance(instr.arg, BasicBlock):
-                        jumps.append(instr)
                 instructions.append(instr)
 
         # Map to new labels
