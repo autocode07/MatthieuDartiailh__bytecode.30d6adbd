@@ -80,12 +80,8 @@ class _BaseBytecodeList(BaseBytecode, list):
     """List subclass providing type stable slicing and copying."""
 
     def __getitem__(self, index):
-        value = super().__getitem__(index)
-        if isinstance(index, slice):
-            value = type(self)(value)
-            value._copy_attr_from(self)
-
-        return value
+        """TODO: Implement this function"""
+        pass
 
     def copy(self):
         new = type(self)(super().copy())
