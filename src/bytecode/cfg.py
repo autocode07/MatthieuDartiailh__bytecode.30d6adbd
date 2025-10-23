@@ -76,18 +76,6 @@ class BasicBlock(_bytecode._InstrList):
 
         return current_lineno
 
-    def get_jump(self):
-        if not self:
-            return None
-
-        last_instr = self[-1]
-        if not (isinstance(last_instr, Instr) and last_instr.has_jump()):
-            return None
-
-        target_block = last_instr.arg
-        assert isinstance(target_block, BasicBlock)
-        return target_block
-
 
 def _compute_stack_size(block, size, maxsize, *, check_pre_and_post=True):
     """Generator used to reduce the use of function stacks.
