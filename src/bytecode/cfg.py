@@ -7,7 +7,7 @@ from bytecode.flags import CompilerFlags
 from bytecode.instr import Instr, Label, SetLineno
 
 
-class BasicBlock(_bytecode._InstrList):
+class BasicBlock():
     def __init__(self, instructions=None):
         # a BasicBlock object, or None
         self.next_block = None
